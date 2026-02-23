@@ -1,0 +1,98 @@
+================================================================================
+EVENT MANAGEMENT PLATFORM - READY TO RUN!
+================================================================================
+
+IMPORTANT: You need MySQL running before starting the backend!
+
+================================================================================
+STEP 1: CREATE MYSQL DATABASE
+================================================================================
+
+Option A - Using MySQL Command Line:
+1. Open MySQL Command Line Client (search in Start menu)
+2. Enter your MySQL root password
+3. Run this command:
+   CREATE DATABASE event_management;
+4. Type: exit
+
+Option B - Using MySQL Workbench:
+1. Open MySQL Workbench
+2. Connect to your MySQL server
+3. Run: CREATE DATABASE event_management;
+
+================================================================================
+STEP 2: CONFIGURE DATABASE PASSWORD
+================================================================================
+
+1. Open this file in Notepad:
+   backend\.env
+
+2. Find the line: DB_PASSWORD=
+
+3. Add your MySQL root password after the = sign
+   Example: DB_PASSWORD=mypassword123
+
+4. Save the file
+
+================================================================================
+STEP 3: START THE BACKEND
+================================================================================
+
+Open PowerShell or Command Prompt in the Project folder and run:
+
+cd backend
+py manage.py migrate
+py manage.py createsuperuser
+py manage.py runserver
+
+The backend will start at: http://localhost:8000
+
+================================================================================
+STEP 4: START THE FRONTEND (IN NEW WINDOW)
+================================================================================
+
+Open a NEW PowerShell or Command Prompt window and run:
+
+cd frontend
+npm install
+npm start
+
+The frontend will start at: http://localhost:3000
+Your browser will open automatically!
+
+================================================================================
+WHAT'S NEXT?
+================================================================================
+
+1. Open http://localhost:3000 in your browser
+2. Click "Sign Up" to create an account
+3. Choose "Customer" or "Service Provider"
+4. Login to the admin panel at http://localhost:8000/admin
+5. Add some Event Types and Service Categories
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "py: command not found"
+Solution: Try "python" instead of "py"
+
+Problem: "npm: command not found"
+Solution: Install Node.js from https://nodejs.org
+
+Problem: "Access denied for user 'root'"
+Solution: Check your password in backend\.env
+
+Problem: "Unknown database 'event_management'"
+Solution: Create the database in MySQL (see Step 1)
+
+================================================================================
+NEED MORE HELP?
+================================================================================
+
+Read the detailed guides:
+- START_HERE.md - Quick setup guide
+- QUICKSTART.md - Detailed instructions
+- README.md - Full documentation
+
+================================================================================

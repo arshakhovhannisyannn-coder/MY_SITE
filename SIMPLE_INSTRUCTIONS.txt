@@ -1,0 +1,113 @@
+================================================================================
+SUPER SIMPLE INSTRUCTIONS - NO CODING NEEDED!
+================================================================================
+
+BEFORE YOU START:
+1. Make sure MySQL is installed and running
+2. Know your MySQL root password
+
+================================================================================
+STEP 1: CREATE DATABASE IN MYSQL
+================================================================================
+
+1. Click Windows Start button
+2. Search for "MySQL Command Line Client"
+3. Click it to open
+4. Enter your MySQL root password when asked
+5. Type this exactly: CREATE DATABASE event_management;
+6. Press Enter
+7. Type: exit
+8. Press Enter
+
+================================================================================
+STEP 2: ADD YOUR MYSQL PASSWORD
+================================================================================
+
+1. Go to folder: C:\Users\USER\Desktop\Project\backend
+2. Find file: .env
+3. Right-click on .env and choose "Open with Notepad"
+4. Find the line that says: DB_PASSWORD=
+5. Add your MySQL password after the = sign
+   Example: DB_PASSWORD=mypassword123
+6. Save the file (Ctrl+S)
+7. Close Notepad
+
+================================================================================
+STEP 3: RUN THE BACKEND (AUTOMATIC)
+================================================================================
+
+1. Go to: C:\Users\USER\Desktop\Project
+2. Find file: SETUP_AND_RUN.bat
+3. Double-click on SETUP_AND_RUN.bat
+4. Follow the instructions on screen
+5. When asked to create a superuser (admin):
+   - Enter a username (example: admin)
+   - Enter your email
+   - Enter a password (remember this!)
+   - Confirm password
+6. Leave this window open - the server is running!
+
+================================================================================
+STEP 4: RUN THE FRONTEND (IN NEW WINDOW)
+================================================================================
+
+1. Go to: C:\Users\USER\Desktop\Project
+2. Find file: RUN_FRONTEND.bat
+3. Double-click on RUN_FRONTEND.bat
+4. Wait for it to install dependencies (first time only)
+5. Your browser will open automatically to http://localhost:3000
+
+================================================================================
+YOU'RE DONE! 🎉
+================================================================================
+
+The website will open in your browser at: http://localhost:3000
+
+You can now:
+- Click "Sign Up" to create an account
+- Choose "Customer" to book services
+- Choose "Service Provider" to offer services
+- Login to admin at: http://localhost:8000/admin (use the superuser you created)
+
+================================================================================
+TO STOP THE SERVERS:
+================================================================================
+
+- In each black window, press Ctrl+C
+- Or just close the windows
+
+================================================================================
+TROUBLESHOOTING:
+================================================================================
+
+Problem: "MySQL Command Line Client" not found
+Solution: MySQL is not installed. Download from https://dev.mysql.com/downloads/installer/
+
+Problem: "py is not recognized"
+Solution: Python is not installed. Download from https://www.python.org/downloads/
+
+Problem: "npm is not recognized"
+Solution: Node.js is not installed. Download from https://nodejs.org/
+
+Problem: Can't find .env file
+Solution: Show hidden files in Windows Explorer:
+   - Open File Explorer
+   - Click View tab
+   - Check "Hidden items"
+
+Problem: Access denied for user 'root'
+Solution: Wrong MySQL password in .env file. Edit it again with correct password.
+
+Problem: Database already exists
+Solution: That's OK! Just continue to the next step.
+
+================================================================================
+NEED HELP?
+================================================================================
+
+Check these files for more details:
+- QUICKSTART.md
+- START_HERE.md
+- README.md
+
+================================================================================
